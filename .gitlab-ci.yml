@@ -1,0 +1,8 @@
+# Validation only: this repo is a notes repo with no artifact (nuuz#1).
+include:
+  - project: 'DroidOpsInc/launch-sequence'
+    ref: main
+    file: '/pipelines/validate-only.yml'
+
+variables:
+  PREFLIGHT_COMMANDS: "sh tests/retirement.sh"
